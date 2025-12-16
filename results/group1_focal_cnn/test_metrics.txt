@@ -1,0 +1,28 @@
+============================================================
+实验名称: group1_focal_cnn
+实验组: group1_focal
+模型: simple_cnn
+Checkpoint: checkpoints/group1_focal_cnn/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 2.6027
+Test Accuracy: 12.57%
+
+8分类详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.1257 (12.57%)
+F1-score (Macro)              : 0.0607 ⭐ 主指标
+F1-score (Weighted)           : 0.0489
+Precision (Macro)             : 0.0413
+Precision (Weighted)          : 0.0323
+Recall (Macro)                : 0.1437
+Recall (Weighted)             : 0.1257
+
+二分类指标 (Benign vs Malignant):
+------------------------------------------------------------
+Binary Accuracy               : 0.6913 (69.13%)
+Binary F1-score               : 0.7890
+Binary Precision              : 0.6767
+Binary Recall                 : 0.9460

@@ -1,0 +1,28 @@
+{
+    "experiment_name": "group2_ctrans_linear_frozen",
+    "group": "group2",
+    "model_name": "ctranspath",
+    "checkpoint": "checkpoints/group2_ctrans_linear_frozen/best_model.pth",
+    "test_loss": 1.761169988764285,
+    "test_accuracy": 46.18669920683344,
+    "metrics": {
+        "accuracy": 0.46186699206833437,
+        "f1_macro": 0.3320759837937043,
+        "f1_weighted": 0.4202771103012352,
+        "precision_macro": 0.42486852060103597,
+        "precision_weighted": 0.47650983032806604,
+        "recall_macro": 0.3510930646805073,
+        "recall_weighted": 0.46186699206833437
+    },
+    "model_info": {
+        "experiment_name": "group2_ctrans_linear_frozen",
+        "group": "group2",
+        "total_parameters": 27526190,
+        "trainable_parameters": 6152,
+        "model_name": "ctranspath",
+        "training_time_seconds": 474.7517685890198,
+        "training_time_formatted": "0h 7m 54s",
+        "best_val_accuracy": 51.592851592851595,
+        "total_epochs": 33
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group5_imagenet_linear_frozen",
+    "group": "group5",
+    "total_parameters": 86751424,
+    "trainable_parameters": 8200,
+    "model_name": "ctranspath",
+    "training_time_seconds": 784.8172900676727,
+    "training_time_formatted": "0h 13m 4s",
+    "best_val_accuracy": 46.697746697746695,
+    "total_epochs": 33
+}

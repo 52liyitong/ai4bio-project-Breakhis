@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group2_ctrans_linear_frozen",
+    "group": "group2",
+    "total_parameters": 27526190,
+    "trainable_parameters": 6152,
+    "model_name": "ctranspath",
+    "training_time_seconds": 2524.6748671531677,
+    "training_time_formatted": "0h 42m 4s",
+    "best_val_accuracy": 53.003533568904594,
+    "total_epochs": 57
+}

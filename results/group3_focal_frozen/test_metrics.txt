@@ -1,0 +1,28 @@
+============================================================
+实验名称: group3_focal_frozen
+实验组: group3_focal
+模型: ctranspath
+Checkpoint: checkpoints/group3_focal_frozen/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 2.4775
+Test Accuracy: 41.73%
+
+8分类详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.4173 (41.73%)
+F1-score (Macro)              : 0.3180 ⭐ 主指标
+F1-score (Weighted)           : 0.3846
+Precision (Macro)             : 0.3803
+Precision (Weighted)          : 0.4602
+Recall (Macro)                : 0.3957
+Recall (Weighted)             : 0.4173
+
+二分类指标 (Benign vs Malignant):
+------------------------------------------------------------
+Binary Accuracy               : 0.8286 (82.86%)
+Binary F1-score               : 0.8715
+Binary Precision              : 0.8029
+Binary Recall                 : 0.9530

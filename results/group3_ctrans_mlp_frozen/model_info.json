@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group3_ctrans_mlp_frozen",
+    "group": "group3",
+    "total_parameters": 28047150,
+    "trainable_parameters": 527112,
+    "model_name": "ctranspath",
+    "training_time_seconds": 347.69441080093384,
+    "training_time_formatted": "0h 5m 47s",
+    "best_val_accuracy": 51.825951825951826,
+    "total_epochs": 25
+}

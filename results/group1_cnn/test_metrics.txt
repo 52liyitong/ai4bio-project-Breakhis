@@ -1,0 +1,21 @@
+============================================================
+实验名称: group1_cnn_baseline
+实验组: group1
+模型: simple_cnn
+Checkpoint: checkpoints/group1_cnn/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 3.2069
+Test Accuracy: 27.76%
+
+详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.2776 (27.76%)
+F1-score (Macro)              : 0.0786 ⭐ 主指标
+F1-score (Weighted)           : 0.2000
+Precision (Macro)             : 0.1109
+Precision (Weighted)          : 0.2066
+Recall (Macro)                : 0.1081
+Recall (Weighted)             : 0.2776

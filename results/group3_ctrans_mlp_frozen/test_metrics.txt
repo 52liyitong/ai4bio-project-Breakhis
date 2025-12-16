@@ -1,0 +1,21 @@
+============================================================
+实验名称: group3_ctrans_mlp_frozen
+实验组: group3
+模型: ctranspath
+Checkpoint: checkpoints/group3_ctrans_mlp_frozen/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 3.1427
+Test Accuracy: 45.15%
+
+详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.4515 (45.15%)
+F1-score (Macro)              : 0.3249 ⭐ 主指标
+F1-score (Weighted)           : 0.4174
+Precision (Macro)             : 0.4339
+Precision (Weighted)          : 0.5094
+Recall (Macro)                : 0.3576
+Recall (Weighted)             : 0.4515

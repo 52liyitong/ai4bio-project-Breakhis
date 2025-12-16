@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group4_focal_finetune",
+    "group": "group4_focal",
+    "total_parameters": 27526190,
+    "trainable_parameters": 27526190,
+    "model_name": "ctranspath",
+    "training_time_seconds": 1637.6362128257751,
+    "training_time_formatted": "0h 27m 17s",
+    "best_val_accuracy": 36.36363636363637,
+    "total_epochs": 71
+}

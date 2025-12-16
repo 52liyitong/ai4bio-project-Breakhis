@@ -1,0 +1,28 @@
+============================================================
+实验名称: group1_cnn_baseline
+实验组: group1
+模型: simple_cnn
+Checkpoint: checkpoints/group1_cnn_breakhis/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 2.3094
+Test Accuracy: 16.34%
+
+8分类详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.1634 (16.34%)
+F1-score (Macro)              : 0.1263 ⭐ 主指标
+F1-score (Weighted)           : 0.1493
+Precision (Macro)             : 0.1657
+Precision (Weighted)          : 0.1684
+Recall (Macro)                : 0.1497
+Recall (Weighted)             : 0.1634
+
+二分类指标 (Benign vs Malignant):
+------------------------------------------------------------
+Binary Accuracy               : 0.5890 (58.90%)
+Binary F1-score               : 0.6608
+Binary Precision              : 0.7667
+Binary Recall                 : 0.5806

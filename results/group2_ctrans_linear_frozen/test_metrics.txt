@@ -1,0 +1,21 @@
+============================================================
+实验名称: group2_ctrans_linear_frozen
+实验组: group2
+模型: ctranspath
+Checkpoint: checkpoints/group2_ctrans_linear_frozen/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 1.7612
+Test Accuracy: 46.19%
+
+详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.4619 (46.19%)
+F1-score (Macro)              : 0.3321 ⭐ 主指标
+F1-score (Weighted)           : 0.4203
+Precision (Macro)             : 0.4249
+Precision (Weighted)          : 0.4765
+Recall (Macro)                : 0.3511
+Recall (Weighted)             : 0.4619

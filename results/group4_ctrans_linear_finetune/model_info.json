@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group4_ctrans_linear_finetune",
+    "group": "group4",
+    "total_parameters": 27526190,
+    "trainable_parameters": 27526190,
+    "model_name": "ctranspath",
+    "training_time_seconds": 875.8784663677216,
+    "training_time_formatted": "0h 14m 35s",
+    "best_val_accuracy": 53.06915306915307,
+    "total_epochs": 38
+}

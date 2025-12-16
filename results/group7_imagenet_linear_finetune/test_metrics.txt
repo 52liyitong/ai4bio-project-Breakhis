@@ -1,0 +1,21 @@
+============================================================
+实验名称: group7_imagenet_linear_finetune
+实验组: group7
+模型: ctranspath
+Checkpoint: checkpoints/group7_imagenet_linear_finetune/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 3.4511
+Test Accuracy: 30.75%
+
+详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.3075 (30.75%)
+F1-score (Macro)              : 0.2158 ⭐ 主指标
+F1-score (Weighted)           : 0.2704
+Precision (Macro)             : 0.2549
+Precision (Weighted)          : 0.2904
+Recall (Macro)                : 0.2677
+Recall (Weighted)             : 0.3075

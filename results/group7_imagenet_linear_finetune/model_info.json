@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group7_imagenet_linear_finetune",
+    "group": "group7",
+    "total_parameters": 86751424,
+    "trainable_parameters": 86751424,
+    "model_name": "ctranspath",
+    "training_time_seconds": 3002.7623677253723,
+    "training_time_formatted": "0h 50m 2s",
+    "best_val_accuracy": 53.84615384615385,
+    "total_epochs": 51
+}

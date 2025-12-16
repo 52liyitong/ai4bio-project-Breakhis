@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group6_imagenet_mlp_frozen",
+    "group": "group6",
+    "total_parameters": 87401408,
+    "trainable_parameters": 658184,
+    "model_name": "ctranspath",
+    "training_time_seconds": 544.9216995239258,
+    "training_time_formatted": "0h 9m 4s",
+    "best_val_accuracy": 38.22843822843823,
+    "total_epochs": 23
+}

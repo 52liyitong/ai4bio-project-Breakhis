@@ -1,0 +1,21 @@
+============================================================
+实验名称: group6_imagenet_mlp_frozen
+实验组: group6
+模型: ctranspath
+Checkpoint: checkpoints/group6_imagenet_mlp_frozen/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 2.2358
+Test Accuracy: 25.50%
+
+详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.2550 (25.50%)
+F1-score (Macro)              : 0.1103 ⭐ 主指标
+F1-score (Weighted)           : 0.2186
+Precision (Macro)             : 0.0952
+Precision (Weighted)          : 0.1950
+Recall (Macro)                : 0.1368
+Recall (Weighted)             : 0.2550

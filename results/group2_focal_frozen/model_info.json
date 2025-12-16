@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group2_focal_frozen",
+    "group": "group2_focal",
+    "total_parameters": 27526190,
+    "trainable_parameters": 6152,
+    "model_name": "ctranspath",
+    "training_time_seconds": 492.13279700279236,
+    "training_time_formatted": "0h 8m 12s",
+    "best_val_accuracy": 37.68453768453769,
+    "total_epochs": 36
+}

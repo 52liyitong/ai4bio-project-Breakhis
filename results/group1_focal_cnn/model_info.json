@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group1_focal_cnn",
+    "group": "group1_focal",
+    "total_parameters": 4822600,
+    "trainable_parameters": 4822600,
+    "model_name": "simple_cnn",
+    "training_time_seconds": 540.2540364265442,
+    "training_time_formatted": "0h 9m 0s",
+    "best_val_accuracy": 16.083916083916083,
+    "total_epochs": 23
+}

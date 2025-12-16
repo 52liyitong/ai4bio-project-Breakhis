@@ -1,0 +1,28 @@
+============================================================
+实验名称: group4_ctrans_linear_finetune
+实验组: group4
+模型: ctranspath
+Checkpoint: checkpoints/group4_ctrans_linear_finetune_breakhis/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 1.9781
+Test Accuracy: 40.62%
+
+8分类详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.4062 (40.62%)
+F1-score (Macro)              : 0.1829 ⭐ 主指标
+F1-score (Weighted)           : 0.3377
+Precision (Macro)             : 0.1690
+Precision (Weighted)          : 0.2991
+Recall (Macro)                : 0.2182
+Recall (Weighted)             : 0.4062
+
+二分类指标 (Benign vs Malignant):
+------------------------------------------------------------
+Binary Accuracy               : 0.9197 (91.97%)
+Binary F1-score               : 0.9408
+Binary Precision              : 0.9565
+Binary Recall                 : 0.9257

@@ -1,0 +1,11 @@
+{
+    "experiment_name": "group1_cnn_baseline",
+    "group": "group1",
+    "total_parameters": 4822600,
+    "trainable_parameters": 4822600,
+    "model_name": "simple_cnn",
+    "training_time_seconds": 762.8193736076355,
+    "training_time_formatted": "0h 12m 42s",
+    "best_val_accuracy": 38.07420494699647,
+    "total_epochs": 22
+}

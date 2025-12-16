@@ -1,0 +1,28 @@
+{
+    "experiment_name": "group1_cnn_baseline",
+    "group": "group1",
+    "model_name": "simple_cnn",
+    "checkpoint": "checkpoints/group1_cnn/best_model.pth",
+    "test_loss": 3.2068556256233154,
+    "test_accuracy": 27.760829774252592,
+    "metrics": {
+        "accuracy": 0.27760829774252593,
+        "f1_macro": 0.07858767504810887,
+        "f1_weighted": 0.1999917687357174,
+        "precision_macro": 0.11092713144690752,
+        "precision_weighted": 0.20655222803867143,
+        "recall_macro": 0.10810238600300998,
+        "recall_weighted": 0.27760829774252593
+    },
+    "model_info": {
+        "experiment_name": "group1_cnn_baseline",
+        "group": "group1",
+        "total_parameters": 4822600,
+        "trainable_parameters": 4822600,
+        "model_name": "simple_cnn",
+        "training_time_seconds": 494.89399313926697,
+        "training_time_formatted": "0h 8m 14s",
+        "best_val_accuracy": 39.93783993783994,
+        "total_epochs": 22
+    }
+}

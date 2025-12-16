@@ -1,0 +1,55 @@
+# Group 1: Simple CNN Baseline
+# 简单的CNN作为baseline
+
+experiment_name: "group1_cnn_baseline"
+group: "group1"
+
+# Model Configuration
+model:
+  name: "simple_cnn"
+  num_classes: 8
+  dropout: 0.5
+
+# Data Configuration
+data:
+  dataset_root: "BreaKHis_v1/BreaKHis_v1/histology_slides/breast"  # 修改为实际数据集路径
+  train_csv: "train_split.csv"
+  val_csv: "val_split.csv"
+  test_csv: "test_split.csv"
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+
+# Training Configuration
+training:
+  epochs: 100
+  optimizer: "adam"
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  scheduler: "cosine"
+  
+  # Loss function
+  loss: "cross_entropy"
+  use_class_weights: true  # 是否使用类别权重平衡
+  
+  # Early stopping
+  early_stopping: true
+  patience: 15
+
+# Checkpoint Configuration
+checkpoint:
+  save_dir: "checkpoints/group1_cnn_breakhis"
+  save_best_only: true
+  save_freq: 10  # 每10个epoch保存一次
+
+# Results Configuration
+results:
+  save_dir: "results/group1_cnn_breakhis"
+  save_predictions: true
+  plot_confusion_matrix: true
+  plot_training_history: true
+
+# Device Configuration
+device: "cuda"  # 'cuda' or 'cpu'
+seed: 42
+

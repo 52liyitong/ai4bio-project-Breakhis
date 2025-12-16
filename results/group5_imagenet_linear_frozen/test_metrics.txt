@@ -1,0 +1,21 @@
+============================================================
+实验名称: group5_imagenet_linear_frozen
+实验组: group5
+模型: ctranspath
+Checkpoint: checkpoints/group5_imagenet_linear_frozen/best_model.pth
+============================================================
+
+测试集整体表现:
+------------------------------------------------------------
+Test Loss: 2.1202
+Test Accuracy: 30.81%
+
+详细指标 (主要用于论文对比):
+------------------------------------------------------------
+Accuracy                      : 0.3081 (30.81%)
+F1-score (Macro)              : 0.1058 ⭐ 主指标
+F1-score (Weighted)           : 0.2071
+Precision (Macro)             : 0.0950
+Precision (Weighted)          : 0.1650
+Recall (Macro)                : 0.1393
+Recall (Weighted)             : 0.3081

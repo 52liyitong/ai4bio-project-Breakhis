@@ -1,0 +1,55 @@
+# Group 3: CTransPath + MLP Classifier + Frozen Backbone
+# CTransPath预训练权重 + MLP分类头 + 冻结Backbone
+
+experiment_name: "group3_ctrans_mlp_frozen"
+group: "group3"
+
+# Model Configuration
+model:
+  name: "ctranspath"
+  num_classes: 8
+  pretrained_path: "ctranspath.pth"
+  classifier_type: "mlp"
+  freeze_backbone: true
+
+# Data Configuration
+data:
+  dataset_root: "BreaKHis_v1/BreaKHis_v1/histology_slides/breast"
+  train_csv: "train_split.csv"
+  val_csv: "val_split.csv"
+  test_csv: "test_split.csv"
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+
+# Training Configuration
+training:
+  epochs: 100
+  optimizer: "adam"
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  scheduler: "cosine"
+  
+  loss: "cross_entropy"
+  use_class_weights: true
+  
+  early_stopping: true
+  patience: 15
+
+# Checkpoint Configuration
+checkpoint:
+  save_dir: "checkpoints/group3_ctrans_mlp_frozen_breakhis"
+  save_best_only: true
+  save_freq: 10
+
+# Results Configuration
+results:
+  save_dir: "results/group3_ctrans_mlp_frozen_breakhis"
+  save_predictions: true
+  plot_confusion_matrix: true
+  plot_training_history: true
+
+# Device Configuration
+device: "cuda"
+seed: 42
+

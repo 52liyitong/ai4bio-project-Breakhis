@@ -1,0 +1,28 @@
+{
+    "experiment_name": "group6_imagenet_mlp_frozen",
+    "group": "group6",
+    "model_name": "ctranspath",
+    "checkpoint": "checkpoints/group6_imagenet_mlp_frozen/best_model.pth",
+    "test_loss": 2.235796201149089,
+    "test_accuracy": 25.503355704697988,
+    "metrics": {
+        "accuracy": 0.2550335570469799,
+        "f1_macro": 0.11025886871049408,
+        "f1_weighted": 0.21856309540231833,
+        "precision_macro": 0.0951764433425435,
+        "precision_weighted": 0.19497164695350103,
+        "recall_macro": 0.13680867964444515,
+        "recall_weighted": 0.2550335570469799
+    },
+    "model_info": {
+        "experiment_name": "group6_imagenet_mlp_frozen",
+        "group": "group6",
+        "total_parameters": 87401408,
+        "trainable_parameters": 658184,
+        "model_name": "ctranspath",
+        "training_time_seconds": 544.9216995239258,
+        "training_time_formatted": "0h 9m 4s",
+        "best_val_accuracy": 38.22843822843823,
+        "total_epochs": 23
+    }
+}
